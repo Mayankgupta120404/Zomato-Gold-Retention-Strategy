@@ -35,12 +35,4 @@ The strategy is designed to deliver the following outcomes based on internal mod
 | **Gold Renewal Rate** | +20% improvement via Gold Streaks |
 
 ---
-
-## 📂 Repository Contents
-*   `/assets`: UI mockups and visual journey maps.
-*   `/analysis`: Excel workbooks detailing metric calculations and projections.
-*   `Final_Case_Study.pdf`: The core deck covering the end-to-end strategy.
-
-
----
 *Disclaimer: This project was conducted as an independent case study to demonstrate product strategy and analytical thinking.*
