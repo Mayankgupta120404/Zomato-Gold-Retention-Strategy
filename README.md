@@ -17,7 +17,7 @@ This project is a comprehensive **Product Case Study** focused on solving the re
 
 ## 🔍 The Problem
 Our analysis of the current market and user persona revealed three primary friction points:
-1. **Checkout Barriers:** The ₹249 minimum order threshold was causing significant rage-quits and cart abandonment for solo diners.
+1. **Checkout Barriers:** The ₹99 minimum order threshold was causing significant rage-quits and cart abandonment for solo diners.
 2. **Trust Gaps:** Lack of price transparency during billing created hesitation during the final checkout stage.
 3. **Habit Churn:** Low post-purchase engagement led to a decline in repeat order frequency once promotional discounts ended.
 
